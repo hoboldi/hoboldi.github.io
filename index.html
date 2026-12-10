@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TODO: update the title and descriptions below along with src/content.js -->
+    <title>Boldizsár Horváth</title>
+    <meta name="description" content="Personal website of Boldizsár Horváth." />
+    <meta name="author" content="Boldizsár Horváth" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://hoboldi.github.io/" />
+
+    <meta property="og:site_name" content="Boldizsár Horváth" />
+    <meta property="og:title" content="Boldizsár Horváth" />
+    <meta property="og:description" content="Personal website of Boldizsár Horváth." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hoboldi.github.io/" />
+
+    <!-- Theme flash prevention: set the dark/light class before React mounts -->
+    <script>
+      (function () {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (stored === 'dark' || (!stored && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

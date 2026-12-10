@@ -1,0 +1,11 @@
+import { PROFILE } from '../content';
+
+const YEAR = new Date().getFullYear();
+
+export function Footer() {
+  return (
+    <footer className="border-t border-slate-200 px-6 py-8 text-center text-sm text-slate-400 dark:border-slate-800 dark:text-slate-600">
+      © {YEAR} {PROFILE.name}. Built with React, Vite & Tailwind CSS.
+    </footer>
+  );
+}
